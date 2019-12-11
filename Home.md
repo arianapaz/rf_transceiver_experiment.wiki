@@ -3,6 +3,9 @@
 ## Description
 This project aims to replicate vulnerabilities of modern RFID security systems, more specifically, those used for passive keyless entry (PKE) in modern vehicles. The goal is to conduct several experiments to demonstrate the existing flaws of PKE systems. Hence, we will emulate PKE systems by building RFID devices using: Raspberry Pis, RF-433-MHZ, F/F cables, and code in Python and C++ for creating the encryption protocol.
 
+## Disclaimer
+This project used [433Utils](https://github.com/ninjablocks/433Utils) to help with the implementation of the communication protocol. Also, [rpi-rf](https://github.com/milaq/rpi-rf) was also used to test the hardware without having to run any of the experiment scripts.
+
 ## Table of Contents
 Below you can find a list of the experiments that will be performed and documented here.
 
