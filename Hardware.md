@@ -34,5 +34,6 @@ To set up the hardware follow the instructions
     ![image](https://github.com/arianapaz/rf_transceiver_experiment/blob/master/images/gpio_pins.png)
     - **Wiring** (Transmitter is on the left and receiver is on the right):
     <img src="https://github.com/arianapaz/rf_transceiver_experiment/blob/master/images/wiring.png" width="480">
+    
     - Use Female  to Female cables to connect Transmitter and Receiver to the Raspberry Pi. The Device NEEDS to be turned off for this step.
 * Next step will be to setup the sotfware. This can be found in the [next section](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Software).
