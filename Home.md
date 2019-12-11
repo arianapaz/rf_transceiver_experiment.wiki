@@ -11,9 +11,9 @@ Below you can find a list of the experiments that will be performed and document
 
 |Task | Description|
 |--|--|
-|[Hardware](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Hardware)| <li>**Hardware:** Description of the hardware to be used</li> <li>**Hardware Setup:** Description of how the hardware components will be put together</li>|
-|[Software](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Software) | Description of the software needed and how to install it |
-|[Experiments](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Experiments) | <li> Sanity check. Prove that we can put the hardware together and recreate an RFID </li> <li>Simulation of an replay attack</li><li>Simulation of a relay attack (with basic  encryption)</li><li>Simulation of a relay attack (with more advanced encryption)</li>|
+|[Hardware](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Hardware)| <li>**Description:** Description of the hardware to be used</li> <li>**Hardware Setup:** Description of how the hardware components will be put together</li>|
+|[Software](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Software) | <li>**Description:** Description of the software</li> <li>**Software Setup:** How to install it</li><li>**Running the Code:** How to run the code</li> |
+|[Experiments](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Experiments) | <li>**Experiment1:** Sanity check. Prove that we can put the hardware together and recreate an RFID </li> <li>**Experiment2:** Simulation of an replay attack</li><li>**Experiment3:** Simulation of a relay attack (with basic  encryption)</li><li>**Experiment4:** Simulation of a relay attack (with more advanced encryption)</li>|
 |[Problems Encountered](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Problems-Encountered) | List of modifications to hardware and software encountered |
 
 ## Credits
