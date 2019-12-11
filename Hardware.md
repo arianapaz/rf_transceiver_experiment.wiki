@@ -24,11 +24,15 @@ To recreate a PKE system we will need the following hardware:
 
 # Hardware Setup
 To set up the hardware follow the instructions 
-* Setup your Raspberry Pi using Raspbian (if you know how to do this you can skip this step)::
+* Setup your Raspberry Pi using Raspbian (if you know how to do this you can skip this step):
     - Download Raspbian on the SD card. The software can be found here https://www.raspberrypi.org/downloads/
     - Unzip the downloaded file. You will get a disk image file
     - You will need to copy the disk image to the SD card. To do this you might need an external tool. I use Win32DiskImager. Here is how Raspberry Pi does it https://www.raspberrypi.org/documentation/installation/installing-images/
     - Lasty inster the SD card into the Raspberry Pi and the Operating System will start running. Chose the desired configurations.
+
+* Attach antennas to the Transmitters and Receivers:
+    - Solder an antenna to each transmitter and receiver to amplify the reception and transmition signals.
+
 * You will need to get wire the transmitter and receiver to the Raspberry Pi
     - **Raspberry Pi pin locations**:
     ![image](https://github.com/arianapaz/rf_transceiver_experiment/blob/master/images/gpio_pins.png)
