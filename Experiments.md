@@ -33,7 +33,9 @@ In this experiment we fully implement the PKE interaction between a car and key 
 ## Experiment 4
 Implementation of rolling codes shifts our problem from guessing a code or deriving a cryptographic key to instead reverse-engineering a pseudo-random number generator (PRNG). A common PRNG type is a linear congruential
 generator (LCG). This can easily be done after obtaining a certain number of codes which will help to get the unknown variables and then obtain the next codes that will be used by the car/key. Hence, allowing us to duplicate the random number generator used by the PKE system, thereby spoofing the LCG and cracking the code system.
+
 Unknown variables: *m*, *a*, *b*
+
 Formula:<img src="https://github.com/arianapaz/rf_transceiver_experiment/blob/master/images/lcg.png">
 
 - **Setup:** 3 Raspberry Pis. Same set up as that of experiment3. As mentioned before, a common method of random number generation is via a linear congruential generator, which can be reverse-engineered with relative ease by having access to consecutive car/key communications, typically around 5.
