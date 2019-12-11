@@ -11,8 +11,7 @@ Below you can find a list of the experiments that will be performed and document
 
 |Task | Description|
 |--|--|
-|[Hardware](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Hardware)| Description of the hardware to be used|
-|[Hardware Setup](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Hardware) | Description of how the hardware components will be put together|
+|[Hardware](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Hardware)| <li>**Hardware:** Description of the hardware to be used</li> <li>**Hardware SetupÑ** Description of how the hardware components will be put together</li>|
 |[Software](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Software) | Description of the software needed and how to install it |
 |[Experiments](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Experiments) | <li> Sanity check. Prove that we can put the hardware together and recreate an RFID </li> <li>Simulation of an replay attack</li><li>Simulation of a relay attack (with basic  encryption)</li><li>Simulation of a relay attack (with more advanced encryption)</li>|
 |[Problems Encountered](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Problems-Encountered) | List of modifications to hardware and software encountered |
