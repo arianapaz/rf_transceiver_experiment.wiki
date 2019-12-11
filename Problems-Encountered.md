@@ -3,7 +3,8 @@ This section describes the challenges we encountered when implementing this proj
 
 ## Hardware 
 - **The chips** we bought are stipulated to be able to communicate up to 10 meters. Ours are very unstable and would not work without the antennas. We would suggest finding better chips.
-- 
+- **The Chargers** we tried at first did not have enough amperage to power the Raspberry Pis, transmitter and receiver at the same time. So we had to get more that had 3 Amps in order to get enough power to the chips and the Raspberry Pi.
+- **Antennas** were added to the chips since we did not have time (nor resources) to order new and better ones.
 
 ## Software
 - **rpi-rf**: this library capture a lot of rf signals. Too many to be good, the communication was very noisy. Which is why we decided to try 433Utils to try and improve the noisy communications.
