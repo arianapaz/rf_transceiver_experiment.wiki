@@ -1,4 +1,4 @@
-This section explain what software is used and how to set it up.
+This section explain what [software](#Software) is used, how to [set it up](#Software-Setup), and how to [run it](#Running-the-Software).
 
 # Software
 This project uses the following libraries to help with the implementation of the communication protocol (433Utils) and to test the hardware without having to run any of the experiment scripts (rpi-rf):
@@ -15,6 +15,8 @@ From the command line on the Raspberry Pi:
 - Go back to the original folder: `cd ..`
 - Run a make all command: `make all`
 
+
+# Running the Software
 Now you can do one of two things: 
 * Test our scripts by running the experiment executables:
   - To simulate the car or the key (without rolling codes) `./experiment2 [car or key]`
