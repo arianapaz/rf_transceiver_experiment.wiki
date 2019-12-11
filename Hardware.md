@@ -1,6 +1,6 @@
-This section cover the [hardware](#Hardware) to use and how to do the [setup](#Hardware-Setup)
+This section cover the [hardware](#Description) to use and how to do the [setup](#Hardware-Setup)
 
-# Hardware
+# Description
 To recreate a PKE system we will need the following hardware:
 - Raspberry Pi 2 or 3 (3 of them)
   - https://www.raspberrypi.org/products/
