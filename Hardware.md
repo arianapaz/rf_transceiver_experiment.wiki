@@ -1,4 +1,4 @@
-This section cover the [hardware](#Hardware) to use and how to do the [setup](#Hardaware-Setup)
+This section cover the [hardware](#Hardware) to use and how to do the [setup](#Hardware-Setup)
 
 # Hardware
 To recreate a PKE system we will need the following hardware:
