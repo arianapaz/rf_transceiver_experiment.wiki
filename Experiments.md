@@ -1,12 +1,11 @@
-# Experiments
-We covered [several experiments](#Experiment-1), each with increasing comlexity in the proposed PKE system. The aim is to demonstrate how the attacks work and [propose improvements](#Proposed-Solution) for the PKE system.
+We covered [several experiments](#Experiment-1), each with increasing complexity in the proposed PKE system. The aim is to demonstrate how the attacks work and [propose improvements](#Proposed-Solution) for the PKE system.
 
 ## Setup
 To test a PKE system we need to first have some RFID device(s). One RFID devices will consist of a Raspberry Pi for on-board computation, a RF433Mhz RFID transmitter and receiver, several female-female jumper cable(s). For the communication protocol we wrote several C++ scripts that utilize publicly available GPIO and RF433 libraries to effectively simulate each of the entities involved in an attack on a PKE system.
 The Raspberry Pi will be used to power the RF433 reader to utilize its read/write capabilities. We will be referring to the combination of a Raspberry Pi and the two RF433 chips as a “transceiver.” The two entities (Pi’s) in the PKE interaction will be referred to as the “car” and the “key”, to stay true to the actual problem space.
 
 ## Experiment 1
-The first experiment serves as a sanity check. The hypothesis is that we can simulate a PKE system and make sure the communication protocol works as expected. In this case, the communication protocol just consists of actively have the "car" and the "key fob" receiving and transmitting messages to eachother.
+The first experiment serves as a sanity check. The hypothesis is that we can simulate a PKE system and make sure the communication protocol works as expected. In this case, the communication protocol just consists of actively have the "car" and the "key fob" receiving and transmitting messages to each other.
 Notice that no script was create for this experiment since we were just testing the communication between the devices.
 
 - **Setup:** two Raspberry Pis each one with a transmitter and a receiver. They will be acting as the "car" and the "key fob". We will proceed to active the receivers for both of them and then send messages while increasing the distance. We will start with a 50 centimeter distance between the devices.
@@ -17,13 +16,13 @@ Notice that no script was create for this experiment since we were just testing 
 This experiment aims to replicate a **replay attack**. This attack is very simple yet very impactful. An attacker obtains a RFID signal amplifying device, which is used to carry the key fob’s signal to the car over a much greater distance than it was originally intended; for example, from inside a person’s house.
 
 * **Setup:**  Just in like the previous experiment there will be 2 Raspberry Pis with their respective receivers and transmitters acting as the "car" and the "key". Additionally we will add a third Raspberry Pi with a receiver and a transmitter that will act as a "thief". This one will actively listening for codes from the car and key and then it will use them to "unlock" the car.
-    - The executable files used are `experiment2`, `experiment2_2`. The first can act as the key or the car by adding the work `key` or `car` afte the executable command. The second executable acts as the thief and will replay RFID messages received.
+    - The executable files used are `experiment2`, `experiment2_2`. The first can act as the key or the car by adding the work `key` or `car` after the executable command. The second executable acts as the thief and will replay RFID messages received.
 * **Goal:** replicate a replay attack.
 * **Results:** successfully replicated a replay attack. The time taken to successfully perform a replay attack was directly dependent on the distance between the devices. We believe this can be remedied by using higher
 quality hardware that is resilient to RF noise, and we recommend doing so as future work.
 
 ## Experiment 3
-This experiment aims to replicate a **relay attack** (or cloning). The best solution for combatting replay attacks is a software technology known as rolling codes. Therefore, this were implemented for the newer PKE systems. However, attackers found a way to crack this system as well. This attacks are much like the relay attack, except they have the added benefit of generating a copy of the PKE transceiver (i.e. car key). An attacker could clone the RFID signal of an unencrypted or poorly encrypted key fob.
+This experiment aims to replicate a **relay attack** (or cloning). The best solution for combating replay attacks is a software technology known as rolling codes. Therefore, this were implemented for the newer PKE systems. However, attackers found a way to crack this system as well. This attacks are much like the relay attack, except they have the added benefit of generating a copy of the PKE transceiver (i.e. car key). An attacker could clone the RFID signal of an unencrypted or poorly encrypted key fob.
 In this experiment we fully implement the PKE interaction between a car and key by implementing rolling codes into our programs, which prevents the use of replay attacks. However, this does not prevent relay attacks; we hypothesize that we will successfully intercept and utilize codes sent by the car and key to unlawfully unlock the vehicle in an amount of time comparable to that of a person walking to their vehicle.
 
 * **Setup:** To simulate this interaction, a challenge message is continuously transmitted from the car transceiver, requesting a response from the key. First, the key is placed in range of the reader to verify that it successfully answers the challenge message. Using our 3rd transceiver “Eve”, we intercepted the signal being broadcast by the car and broadcast it openly to evoke a response from the key. Once the key response, we intercept its transmission and begin openly transmitting it until the car unlocks. This experiment was run at several distances with different challenge message/responses, where the distance is the length of one of two sides of an equilateral triangle comprised of the three entities.
