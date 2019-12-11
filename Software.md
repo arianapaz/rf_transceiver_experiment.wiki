@@ -1,6 +1,6 @@
-This section explain what [software](#Software) is used, how to [set it up](#Software-Setup), and how to [run it](#Running-the-Software).
+This section explain what [software](#Description) is used, how to [set it up](#Software-Setup), and how to [run it](#Running-the-Programs).
 
-# Software
+# Description
 This project uses the following libraries to help with the implementation of the communication protocol (433Utils) and to test the hardware without having to run any of the experiment scripts (rpi-rf):
 - [rpi-rf](https://pypi.org/project/rpi-rf/): Python module for sending and receiving signals with Raspberry Pi.
 - [433Utils](https://github.com/ninjablocks/433Utils): C++ module for sending and receiving signals with Raspberry Pi.
@@ -16,7 +16,7 @@ From the command line on the Raspberry Pi:
 - Run a make all command: `make all`
 
 
-# Running the Software
+# Running the Programs
 Now you can do one of two things: 
 * Test our scripts by running the experiment executables:
   - To simulate the car or the key (without rolling codes) `./experiment2 [car or key]`
