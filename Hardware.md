@@ -1,3 +1,5 @@
+This section cover the [hardware](#Hardware) to use and how to do the [setup](#Hardaware-Setup)
+
 # Hardware
 To recreate a PKE system we will need the following hardware:
 - Raspberry Pi 2 or 3 (3 of them)
@@ -21,9 +23,16 @@ To recreate a PKE system we will need the following hardware:
   <img src="https://github.com/arianapaz/rf_transceiver_experiment/blob/master/images/cable.jpg" width="360">
 
 # Hardware Setup
-To set up the hardware follow the instructions:
-- You will need to get wire the transmitter and receiver to the Raspberry Pi
-  - **Raspberry Pi pin locations**:
-  ![image](https://github.com/arianapaz/rf_transceiver_experiment/blob/master/images/gpio_pins.png)
-  - **Wiring**:
-  <img src="https://github.com/arianapaz/rf_transceiver_experiment/blob/master/images/wiring.png" width="480">
+To set up the hardware follow the instructions 
+* Setup your Raspberry Pi using Raspbian (if you know how to do this you can skip this step)::
+    - Download Raspbian on the SD card. The software can be found here https://www.raspberrypi.org/downloads/
+    - Unzip the downloaded file. You will get a disk image file
+    - You will need to copy the disk image to the SD card. To do this you might need an external tool. I use Win32DiskImager. Here is how Raspberry Pi does it https://www.raspberrypi.org/documentation/installation/installing-images/
+    - Lasty inster the SD card into the Raspberry Pi and the Operating System will start running. Chose the desired configurations.
+* You will need to get wire the transmitter and receiver to the Raspberry Pi
+    - **Raspberry Pi pin locations**:
+    ![image](https://github.com/arianapaz/rf_transceiver_experiment/blob/master/images/gpio_pins.png)
+    - **Wiring** (Transmitter is on the left and receiver is on the right):
+    <img src="https://github.com/arianapaz/rf_transceiver_experiment/blob/master/images/wiring.png" width="480">
+    - Use Female  to Female cables to connect Transmitter and Receiver to the Raspberry Pi. The Device NEEDS to be turned off for this step.
+* Next step will be to setup the sotfware. This can be found in the [next section](https://github.com/arianapaz/rf_transceiver_experiment/wiki/Software).
